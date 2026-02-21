@@ -1,0 +1,4 @@
+{
+  "prompt_file": "prompt.md",
+  "output_fields": ["resumo", "sentimento"]
+}
